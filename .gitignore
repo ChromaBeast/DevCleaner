@@ -1,0 +1,16 @@
+# Binaries
+devcleaner
+devcleaner.exe
+devcleaner-linux
+devcleaner-darwin-arm64
+devcleaner-darwin-amd64
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Temporary & OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
